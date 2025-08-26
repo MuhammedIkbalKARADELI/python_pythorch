@@ -1,0 +1,73 @@
+# Bytecode dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Folders
+dataset/
+datasets/
+MNIST/
+train/
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpointleri
+.ipynb_checkpoints/
+
+# PyInstaller çıktıları
+*.spec
+dist/
+build/
+
+# Log dosyaları
+*.log
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Test / coverage çıktıları
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+
+# Paketleme dosyaları
+*.egg-info/
+.eggs/
+*.egg
+
+# Cache
+*.mypy_cache/
+.pytest_cache/
+__pypackages__/
+
+# Local config
+*.env
+*.ini
+*.cfg
+
+# Outputs
+*.out
+*.dat
+*.csv
+*.h5
+*.pth
+*.ckpt
+*.zip
+
+# Docs
+*.pdf
+*.docx
+*.pptx
